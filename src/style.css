@@ -692,10 +692,25 @@ h4,
   z-index: 15;
 }
 
-.label-tl { top: 120px; left: calc(50% - 250px); }
-.label-tr { top: 180px; right: calc(50% - 280px); }
-.label-bl { bottom: 300px; left: calc(50% - 220px); }
-.label-br { bottom: 250px; right: calc(50% - 250px); }
+.label-tl {
+  top: 120px;
+  left: calc(50% - 250px);
+}
+
+.label-tr {
+  top: 180px;
+  right: calc(50% - 280px);
+}
+
+.label-bl {
+  bottom: 300px;
+  left: calc(50% - 220px);
+}
+
+.label-br {
+  bottom: 250px;
+  right: calc(50% - 250px);
+}
 
 /* Card Positions */
 .top-left {
@@ -728,12 +743,14 @@ h4,
   transform: translateY(-50%);
 }
 
-.top-left::before, .bottom-left::before {
+.top-left::before,
+.bottom-left::before {
   left: 100%;
   width: 60px;
 }
 
-.top-right::before, .bottom-right::before {
+.top-right::before,
+.bottom-right::before {
   right: 100%;
   width: 60px;
 }
@@ -748,13 +765,15 @@ h4,
   background: white;
 }
 
-.top-left::after, .bottom-left::after {
+.top-left::after,
+.bottom-left::after {
   right: -60px;
   top: 50%;
   transform: translateY(-50%);
 }
 
-.top-right::after, .bottom-right::after {
+.top-right::after,
+.bottom-right::after {
   left: -60px;
   top: 50%;
   transform: translateY(-50%);
@@ -863,11 +882,12 @@ h4,
 .massive-number {
   position: absolute;
   top: 50%;
-  left: -20px;
-  transform: translateY(-50%);
+  left: 50%;
+  transform: translate(-50%, -50%);
+  text-align: center;
   font-family: var(--font-serif);
   font-size: 15rem;
-  color: rgba(255, 255, 255, 0.03);
+  color: rgba(255, 255, 255, 0.1);
   z-index: 1;
   pointer-events: none;
   line-height: 1;
@@ -919,10 +939,6 @@ h4,
   order: 1;
 }
 
-.journey-stage-container.reverse .massive-number {
-  left: auto;
-  right: -20px;
-}
 
 .narrow-desc .stage-desc {
   max-width: 140px;
